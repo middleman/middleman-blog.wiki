@@ -1,0 +1,1 @@
+Wonderful structure of the multilanguage blog
