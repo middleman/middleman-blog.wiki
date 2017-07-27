@@ -30,7 +30,7 @@ Locals	lang, locale
 
 Here are the settings in config.rb
 
-```
+```ruby
 langs = [:ru, :en]
 root_lang = :ru
 activate :i18n, :langs => langs, :mount_at_root => root_lang
